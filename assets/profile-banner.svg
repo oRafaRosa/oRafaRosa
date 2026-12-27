@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-labelledby="title desc">
+<title id="title">Rafael Rosa — AI engineering, software and audit technology</title><desc id="desc">Graphite gradient banner, orange concentric nodes and a connected network on the right.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#11151C"/><stop offset="1" stop-color="#242A34"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#FB8B45" stop-opacity=".26"/><stop offset="1" stop-color="#FB8B45" stop-opacity="0"/></radialGradient>
+ <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M 36 0 L 0 0 0 36" fill="none" stroke="#B6C1D0" stroke-opacity=".075"/></pattern>
+</defs>
+<rect x="1" y="1" width="1278" height="358" rx="28" fill="url(#bg)" stroke="#39434F" stroke-width="2"/>
+<rect x="2" y="2" width="1276" height="356" rx="28" fill="url(#grid)"/>
+<ellipse cx="1000" cy="180" rx="275" ry="168" fill="url(#glow)"/>
+<g fill="none" stroke="#8292A5" stroke-opacity=".45" stroke-width="2">
+<path d="M814 113 922 64 1044 107 1167 61 M814 113 869 251 970 183 1044 107 M922 64 970 183 1130 230 1167 61 M869 251 1013 306 1130 230 1202 295 M1013 306 970 183 M1044 107 1130 230"/>
+</g>
+<g fill="#1B232D" stroke="#738499" stroke-width="2">
+<circle cx="814" cy="113" r="9"/><circle cx="922" cy="64" r="12"/><circle cx="1044" cy="107" r="10"/><circle cx="1167" cy="61" r="7"/><circle cx="869" cy="251" r="10"/><circle cx="1013" cy="306" r="9"/><circle cx="1130" cy="230" r="14"/><circle cx="1202" cy="295" r="7"/>
+</g>
+<g fill="none" stroke="#FB8B45" stroke-opacity=".4"><circle cx="970" cy="183" r="66"/><circle cx="970" cy="183" r="46"/></g>
+<circle cx="970" cy="183" r="26" fill="#FB8B45"/><circle cx="970" cy="183" r="10" fill="#FFF3E8"/>
+<path d="M970 183 1044 107 M970 183 869 251" stroke="#FB8B45" stroke-width="2.5" stroke-opacity=".88"/>
+<g font-family="system-ui,-apple-system,Segoe UI,Arial,sans-serif">
+<rect x="48" y="46" width="10" height="10" rx="3" fill="#FB8B45"/>
+<text x="71" y="56" fill="#FBB180" font-size="19" font-weight="650" letter-spacing="3">BUILDING INTELLIGENT SYSTEMS</text>
+<text x="48" y="150" fill="#F8FAFC" font-size="85" font-weight="750" letter-spacing="-3">Rafael Rosa</text>
+<text x="51" y="199" fill="#C8D1DF" font-size="30" font-weight="500">AI engineering · Software · Audit tech</text>
+<path d="M51 235h610" stroke="#576171" stroke-opacity=".65"/>
+<text x="51" y="280" fill="#FBB180" font-size="21" font-weight="650">FOUNDER / AUDITFOLLOW</text>
+<text x="51" y="316" fill="#AAB8CB" font-size="19">São Paulo, Brazil  ·  From business problems to working products.</text>
+</g></svg>
